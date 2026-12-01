@@ -1,0 +1,26 @@
+# Compiled CUDA binaries
+matrix_add
+matrix_mul
+shared_demo
+hello
+vector_add
+double_elements
+
+# Build outputs
+build/
+bin/
+*.o
+*.obj
+*.exe
+*.out
+*.so
+*.a
+a.out
+*.ptx
+*.cubin
+*.fatbin
+
+# Editor / OS noise
+.vscode/
+*.swp
+.DS_Store
