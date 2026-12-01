@@ -1,6 +1,6 @@
 # cuda-learning
 
-CUDA 学习示例仓库，记录从线程/块基础到共享内存的练习程序。
+CUDA 学习示例仓库。
 
 | 文件 | 说明 |
 | --- | --- |
@@ -18,4 +18,3 @@ nvcc hello.cu -o hello
 ./hello
 ```
 
-编译生成的可执行文件已在 `.gitignore` 中屏蔽，不会提交到仓库。
